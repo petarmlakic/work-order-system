@@ -52,7 +52,7 @@ The project uses three main tables:
 
 1. Clone the repository:
 
-git clone https://github.com/your-username/work-order-system.git
+git clone https://github.com/petarmlakic/work-order-system.git
 
 2. Enter the project folder:
 
